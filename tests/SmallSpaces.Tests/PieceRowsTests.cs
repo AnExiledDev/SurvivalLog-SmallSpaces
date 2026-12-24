@@ -17,6 +17,16 @@ public class PieceRowsTests
 
     private static RowPlan Furniture(PieceKind kind, PieceSettings? settings = null) => Row(Plan(kind, settings), Table.Furniture, kind.Ids.Furniture);
 
+    // The mod takes its paint from the stock mesh with this name. Sofa and Shelf start with an S, which is easy to
+    // mistake for the _S1 the name should stop at.
+    [Theory]
+    [InlineData("P_Refrigerator_002_S1_M03", "G_Refrigerator_002")]
+    [InlineData("P_Sofa_009_S1_M03", "G_Sofa_009")]
+    [InlineData("P_WashingMachine_002_S1_M01", "G_WashingMachine_002")]
+    [InlineData("P_Nightstand_001_S1_M03", "G_Nightstand_001")]
+    [InlineData("P_Shelf_013_S1_M01", "G_Shelf_013")]
+    public void AStockPieceKnowsItsMeshName(string prefab, string mesh) => Assert.Equal(mesh, (PieceRows.Sofa with { Prefab = prefab }).MeshName);
+
     // The game follows recipe -> package -> unpack action -> effect, and package -> furniture. One wrong link makes a
     // recipe that crafts a stock fridge.
     [Theory]

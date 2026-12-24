@@ -45,7 +45,7 @@
     <AssemblyMetadata Include="ModManager.Description" Value="Adds furniture for small spots: a mini fridge, an armchair, a slim washing machine, a corner shelf and a wall cabinet.&#10;新增适合小空间的家具：迷你冰箱、单人沙发、窄身洗衣机、墙角置物架和吊柜。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="Gameplay" />
-    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.2.24806" />
+    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.2.25264" />
     <AssemblyMetadata Include="ModManager.Settings" Value="Live" />
     <AssemblyMetadata Include="ModManager.GitHub" Value="AnExiledDev/SurvivalLog-SmallSpaces" />
     <AssemblyMetadata Include="ModManager.Changelog" Value="https://github.com/AnExiledDev/SurvivalLog-SmallSpaces/blob/main/CHANGELOG.md" />

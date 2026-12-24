@@ -11,7 +11,11 @@ public sealed record RowIds(int Item, int Furniture, int Recipe, int Action, int
 /// A furniture piece the game already has: its rows, and the package and recipe of its first colour (Sage Green). The
 /// other seven colours follow those two, one id each.
 /// </summary>
-public sealed record StockPiece(RowIds Ids, int DyedItem, int DyedRecipe, string Prefab);
+public sealed record StockPiece(RowIds Ids, int DyedItem, int DyedRecipe, string Prefab)
+{
+    /// <summary>How the names of its meshes start: P_Sofa_009_S1_M03 holds G_Sofa_009 and on.</summary>
+    public string MeshName => "G_" + Prefab.Substring(2, Prefab.LastIndexOf("_S", StringComparison.Ordinal) - 2);
+}
 
 /// <summary>
 /// What the player sets for one piece. PowerCost counts only for a piece that runs on power, ColdRate only for the

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Fixed the mod not loading at all. None of its furniture showed up in the game.
+- Made for Survival Log 1.2.25264.
+
 ## 0.1.0
 
 - First version, made for Survival Log 1.2.24806. Needs Exiled's Toolkit 0.33.0 or newer.

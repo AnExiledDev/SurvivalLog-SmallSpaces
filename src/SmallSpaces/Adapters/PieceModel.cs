@@ -572,8 +572,7 @@ internal static class PieceModel
             Kind = kind;
             Path = Folder + kind.ResName;
             StockPath = Folder + kind.Copied.Prefab;
-            // P_Sofa_009_S1_M03 holds meshes named G_Sofa_009 and on.
-            StockPart = "G_" + kind.Copied.Prefab.Substring(2, kind.Copied.Prefab.IndexOf("_S", StringComparison.Ordinal) - 2);
+            StockPart = kind.Copied.MeshName;
         }
 
         public PieceKind Kind { get; }
