@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0
+
+- First version, made for Survival Log 1.2.24806. Needs Exiled's Toolkit 0.33.0 or newer.
+- Adds the Mini Fridge, a small fridge that keeps food cold. Its door opens and a light comes on inside while you use it.
+- Adds the Armchair, a sofa for one that you can nap or rest in.
+- Adds the Slim Washing Machine, which washes clothes in a small spot. Its drum turns while it washes.
+- Adds the Corner Shelf, a tall shelf with storage that stands in a corner.
+- Adds the Wall Cabinet, a cabinet with storage that hangs on the wall.
+- You can craft every piece in any of the game's 8 colors, or dye it later.
