@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Fixed: the game could freeze for a moment the first time you placed a piece. The models are now made while your save loads, so the first load after you start the game takes a little longer.
+- Needs Exiled's Toolkit 0.50.0 or newer.
+
 ## 0.1.1
 
 - Fixed the mod not loading at all. None of its furniture showed up in the game.

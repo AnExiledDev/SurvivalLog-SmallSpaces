@@ -15,11 +15,11 @@ namespace SmallSpaces;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.smallspaces";
-    private const string Version = "0.1.1";
+    private const string Version = "0.1.2";
 
     /// <summary>Exiled's Toolkit: applies each setting as soon as it changes, and reads the game's singletons safely.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
-    private const string ToolkitVersion = ">=0.33.0";
+    private const string ToolkitVersion = ">=0.50.0";
 
     public override void Load()
     {
