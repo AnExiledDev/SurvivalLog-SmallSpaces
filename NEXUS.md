@@ -17,7 +17,7 @@ Small Spaces adds five pieces of furniture to Survival Log for the small spots i
 [*][b]Craft or buy[/b]: each recipe shows at the workbench once you reach its Production level. Before the disaster, the furniture shops sell all five.[/*]
 [*][b]Settings[/b]: you set storage size, how long the fridge keeps food, power use, what naps and rests give, materials, what a piece gives back when taken down, Production level, shop price and shop stock. Change them on the Mod Manager's Mods screen or in the config file.[/*]
 [*][b]Safe to remove[/b]: the game saves each piece as furniture it already has, so a save still loads without the mod. Before you remove it, turn on the UninstallPrep setting and load your save. The mod's packages in bags and storage become the game's Fridge, Sofa, Washing Machine and Medium Storage Rack packages, so nothing is lost. Then save, quit and delete SmallSpaces.dll.[/*]
-[*][b]Two languages[/b]: English and Chinese.[/*]
+[*][b]Six languages[/b]: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [size=5]Default numbers[/size]
@@ -34,7 +34,7 @@ Small Spaces adds five pieces of furniture to Survival Log for the small spots i
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.25264. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 or newer. Small Spaces does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each piece's materials and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.[/*]
@@ -75,7 +75,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-SmallSpac
 [*][b]制作或购买[/b]：达到对应的生产等级后，配方就会出现在工作台。灾难前，家具店五件都卖。[/*]
 [*][b]设置[/b]：储物格大小、冰箱的保鲜时间、耗电、小睡和休息的效果、材料、拆除返还、生产等级、商店价格和库存都由你决定。可以在 Mod Manager 的「模组」界面改，也可以改配置文件。[/*]
 [*][b]可以放心移除[/b]：游戏会把这些家具存成原本就有的家具，所以移除本模组后存档仍能读取。移除前请先打开 UninstallPrep 设置并读取存档：背包和储物里的本模组包裹会变成双门冰箱、沙发、洗衣机和中型置物架的包裹，不会丢失。然后存档、退出，再删除 SmallSpaces.dll。[/*]
-[*][b]两种语言[/b]：英文和中文。[/*]
+[*][b]六种语言[/b]：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [size=5]默认数值[/size]
@@ -91,7 +91,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-SmallSpac
 
 [size=5]前置需求[/size]
 [list]
-[*]Survival Log 1.2.25264。游戏更新后，在模组更新前可能无法使用。[/*]
+[*]Survival Log 1.3.25706。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。每件家具的材料和拆除返还都显示为物品卡片，带物品图片和名称：从列表里挑物品、设好数量即可，不用查物品编号。[/*]
