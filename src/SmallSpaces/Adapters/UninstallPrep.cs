@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using GameCore.HotUpdate;
 using GameCore.HotUpdate.Battle.Logic;
 using SmallSpaces.Core;
+using Il2CppReturns = Il2CppSystem.Collections.Generic.List<GameCore.HotUpdate.BasketScheduledReturn>;
 using Il2CppItemSaves = Il2CppSystem.Collections.Generic.List<GameCore.HotUpdate.ItemSave>;
 using Il2CppStock = Il2CppSystem.Collections.Generic.Dictionary<int, int>;
 using ExiledToolkit.Game;
@@ -12,7 +13,8 @@ namespace SmallSpaces.Adapters;
 /// <summary>
 /// While the Uninstall prep setting is on, turns everything of the mod's in the loaded run into what a game without
 /// the mod knows (see <see cref="Uninstall"/>): the pieces' packages in bags, storage and on the floor of the place the
-/// player is in, the same in every other place the save holds, the shops' stock, and the pre-disaster purchase record.
+/// player is in, the same in every other place the save holds, in the
+/// neighbour's basket and waiting at the beacon, the shops' stock, and the pre-disaster purchase record.
 /// The stock setting is held at 0 meanwhile, so the shops stop listing the pieces. Nothing it changes is undone when
 /// the setting goes off again: the packages do not change back.
 /// It sweeps right before every save, in a prefix on BattleLogicWorld.SaveGame: every save of the run (a manual save,
@@ -90,7 +92,10 @@ internal static class UninstallPrep
         var shops = ShopStock.RemovePieces();
         var bought = Ledger(world._DataCollectionManager);
         var recipes = Recipes(world._ToolTableManager);
-        var saved = save == null ? 0 : Saved(save);
+        var saved = save == null ? 0 : Saved(save) + BeaconQueue(save);
+
+        // The save is given the live list of basket returns when it is written.
+        saved += BasketReturns(world._NeighborBasketReturnManager?.pendingReturns);
 
         if (packages + shops + bought + saved + recipes > 0)
             Log($"Uninstall prep: {packages} packages here and {saved} saved elsewhere turned into the game's furniture, {shops} shop entries removed, {bought} purchase records moved to the game's furniture, {recipes} recipes taken off the unlocked list. Save the game, then remove SmallSpaces.dll.");
@@ -199,6 +204,49 @@ internal static class UninstallPrep
         if (save._BuildShopStockSnapshot_k__BackingField is { } snapshots)
             foreach (var stock in snapshots.Values)
                 RemoveFrom(stock);
+
+        return count;
+    }
+
+    /// <summary>What the player put in the neighbour's basket and has not got back yet.</summary>
+    private static int BasketReturns(Il2CppReturns? returns)
+    {
+        if (returns == null) return 0;
+
+        var count = 0;
+
+        foreach (var pending in returns)
+        {
+            var items = pending?._SentItemConfigIds_k__BackingField;
+
+            if (items == null) continue;
+
+            for (var i = 0; i < items.Count; i++)
+            {
+                if (Uninstall.StockItem(items[i], PieceRows.All) is not int stock) continue;
+
+                items[i] = stock;
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+    /// <summary>The furniture waiting to move in at the beacon, which is kept only in the save.</summary>
+    private static int BeaconQueue(SaveChildData save)
+    {
+        if (save._BeaconMoveInQueue_k__BackingField is not { } queue) return 0;
+
+        var count = 0;
+
+        foreach (var waiting in queue)
+        {
+            if (waiting == null || Uninstall.StockFurniture(waiting._FurnitureConfigId_k__BackingField, PieceRows.All) is not int stock) continue;
+
+            waiting._FurnitureConfigId_k__BackingField = stock;
+            count++;
+        }
 
         return count;
     }

@@ -3,6 +3,7 @@
 ## 0.1.3
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations.
+- `UninstallPrep` now also covers furniture in the neighbor's basket and furniture still waiting at the beacon.
 - Made for Survival Log 1.3.25706.
 
 ## 0.1.2
