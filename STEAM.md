@@ -14,7 +14,7 @@ Description (Steam BBCode):
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] installs this mod when you subscribe and removes it when you unsubscribe. Before you unsubscribe, read Uninstall below.[/*]
-[*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
 [/list]
 
 Small Spaces adds five pieces of furniture for the small spots in your home. The Wall Cabinet goes on a wall spot, and the other four go where a Nightstand goes. They look like a set.
@@ -53,7 +53,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 会在你订阅时自动安装本模组，取消订阅时自动移除。取消订阅前，请先看下面的「卸载」。[/*]
-[*]适用于 Survival Log 1.3.25706。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.3.26018。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 小空间家具新增五件适合小地方的家具。吊柜挂在墙上的位置，另外四件放在床头柜能放的位置。五件家具风格统一，可以配成一套。
