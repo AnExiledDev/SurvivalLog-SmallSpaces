@@ -66,6 +66,8 @@ internal static class PieceModel
 
         foreach (var look in Looks) look.Build = ModelBuilds.Add("Small Spaces", look.Name, () => Template(look));
 
+        foreach (var kind in PieceRows.All) ChristmasLooks.Add("Small Spaces", kind.Name, kind.Ids.Furniture, kind.ResName, () => Resource(kind.ModelFile.Replace(".glb", "_Xmas.glb")));
+
         hooks.Patch(typeof(PieceModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(PieceModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
     }

@@ -11,7 +11,7 @@ Description (Steam BBCode):
 [h2]Before you subscribe[/h2]
 [list]
 [*]This is a BepInEx mod. Install BepInEx 6 first with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]this guide[/url]. The game's mod menu can't load it.[/*]
-[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
+[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] installs this mod when you subscribe and removes it when you unsubscribe. Before you unsubscribe, read Uninstall below.[/*]
 [*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
@@ -27,6 +27,7 @@ Small Spaces adds five pieces of furniture for the small spots in your home. The
 [*][b]Corner Shelf and Wall Cabinet:[/b] Storage for a corner and for a wall. A setting turns your corner shelves to fit a corner on the other side.[/*]
 [*][b]Dye, craft or buy:[/b] All five come in the game's 8 colors. Craft them at the workbench once you reach the Production level, or buy them in furniture shops before the disaster.[/*]
 [*][b]Fully configurable:[/b] Storage size, how long the fridge keeps food, power, naps and rests, materials, refunds, Production level, shop price and stock.[/*]
+[*][b]Christmas looks:[/b] All five pieces have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.[/*]
 [*][b]Seven languages:[/b] English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
@@ -49,7 +50,7 @@ For bugs, send BepInEx\LogOutput.log.
 [h2]简体中文[/h2]
 [list]
 [*]这是一个 BepInEx 模组。请先按[url=https://sldb.core-directive.com/zh/mods/install/]这篇教程[/url]安装 BepInEx 6。游戏的模组菜单无法加载它。[/*]
-[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
+[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 会在你订阅时自动安装本模组，取消订阅时自动移除。取消订阅前，请先看下面的「卸载」。[/*]
 [*]适用于 Survival Log 1.3.25706。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
@@ -65,6 +66,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*][b]墙角置物架和吊柜：[/b]放在墙角和挂在墙上的储物家具。有一项设置能让墙角置物架转过来，适合另一边的墙角。[/*]
 [*][b]染色、制作或购买：[/b]五件都有游戏里的 8 种颜色。达到对应的生产等级后可以在工作台制作，也能在灾难前的家具店买到。[/*]
 [*][b]全部可调：[/b]储物格大小、冰箱的保鲜时间、耗电、小睡和休息的效果、材料、拆除返还、生产等级、商店价格和库存都能设置。[/*]
+[*][b]圣诞外观：[/b]五件家具都有圣诞外观，用法和游戏里的圣诞外观一样：在规划模式的「装修」页签里选择。需要游戏的免费 DLC「生存日志：末日也要过圣诞」，并在存档里领取「圣诞家具外观」。[/*]
 [*][b]七种语言：[/b]英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 

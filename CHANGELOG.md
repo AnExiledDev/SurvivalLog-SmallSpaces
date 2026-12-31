@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- New: all five pieces have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.
+- Needs Exiled's Toolkit 0.55.0 or newer.
+
 ## 0.1.4
 
 - Now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
