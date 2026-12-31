@@ -5,8 +5,8 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/3-remove-with-care.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
-[url=https://sldb.core-directive.com/mods/small-spaces/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 모드 페이지와 설치 가이드 / 日本語のMODページと導入ガイド / Страница мода и гайд по установке на русском / Page du mod et guide d'installation en français[/url]
+[img]https://sldb.core-directive.com/media/steam/languages-7.png?v=1[/img]
+[url=https://sldb.core-directive.com/mods/small-spaces/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 모드 페이지와 설치 가이드 / 日本語のMODページと導入ガイド / Страница мода и гайд по установке на русском / Page du mod et guide d'installation en français / Página del mod y guía de instalación en español[/url]
 
 [h2]Before you subscribe[/h2]
 [list]
@@ -27,7 +27,7 @@ Small Spaces adds five pieces of furniture for the small spots in your home. The
 [*][b]Corner Shelf and Wall Cabinet:[/b] Storage for a corner and for a wall. A setting turns your corner shelves to fit a corner on the other side.[/*]
 [*][b]Dye, craft or buy:[/b] All five come in the game's 8 colors. Craft them at the workbench once you reach the Production level, or buy them in furniture shops before the disaster.[/*]
 [*][b]Fully configurable:[/b] Storage size, how long the fridge keeps food, power, naps and rests, materials, refunds, Production level, shop price and stock.[/*]
-[*][b]Six languages:[/b] English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Seven languages:[/b] English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -65,7 +65,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*][b]墙角置物架和吊柜：[/b]放在墙角和挂在墙上的储物家具。有一项设置能让墙角置物架转过来，适合另一边的墙角。[/*]
 [*][b]染色、制作或购买：[/b]五件都有游戏里的 8 种颜色。达到对应的生产等级后可以在工作台制作，也能在灾难前的家具店买到。[/*]
 [*][b]全部可调：[/b]储物格大小、冰箱的保鲜时间、耗电、小睡和休息的效果、材料、拆除返还、生产等级、商店价格和库存都能设置。[/*]
-[*][b]六种语言：[/b]英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
+[*][b]七种语言：[/b]英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [h2]会用到什么[/h2]

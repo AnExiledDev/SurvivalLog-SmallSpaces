@@ -17,7 +17,7 @@ Small Spaces adds five pieces of furniture to Survival Log for the small spots i
 [*][b]Craft or buy[/b]: each recipe shows at the workbench once you reach its Production level. Before the disaster, the furniture shops sell all five.[/*]
 [*][b]Settings[/b]: you set storage size, how long the fridge keeps food, power use, what naps and rests give, materials, what a piece gives back when taken down, Production level, shop price and shop stock. Change them on the Mod Manager's Mods screen or in the config file.[/*]
 [*][b]Safe to remove[/b]: the game saves each piece as furniture it already has, so a save still loads without the mod. Before you remove it, turn on the UninstallPrep setting and load your save. The mod's packages in bags and storage become the game's Fridge, Sofa, Washing Machine and Medium Storage Rack packages, so nothing is lost. Then save, quit and delete SmallSpaces.dll.[/*]
-[*][b]Six languages[/b]: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Seven languages[/b]: English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The furniture's names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [size=5]Default numbers[/size]
@@ -75,7 +75,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-SmallSpac
 [*][b]制作或购买[/b]：达到对应的生产等级后，配方就会出现在工作台。灾难前，家具店五件都卖。[/*]
 [*][b]设置[/b]：储物格大小、冰箱的保鲜时间、耗电、小睡和休息的效果、材料、拆除返还、生产等级、商店价格和库存都由你决定。可以在 Mod Manager 的「模组」界面改，也可以改配置文件。[/*]
 [*][b]可以放心移除[/b]：游戏会把这些家具存成原本就有的家具，所以移除本模组后存档仍能读取。移除前请先打开 UninstallPrep 设置并读取存档：背包和储物里的本模组包裹会变成双门冰箱、沙发、洗衣机和中型置物架的包裹，不会丢失。然后存档、退出，再删除 SmallSpaces.dll。[/*]
-[*][b]六种语言[/b]：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
+[*][b]七种语言[/b]：英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。家具的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [size=5]默认数值[/size]

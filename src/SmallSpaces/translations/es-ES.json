@@ -1,0 +1,414 @@
+{
+  "format": 1,
+  "language": "es-ES",
+  "name": "Español",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SmallSpaces.Texts.Package": {
+      "en": "{0} Package",
+      "zh": "{0}包裹",
+      "text": "Paquete: {0}"
+    },
+    "SmallSpaces.Texts.DyedPackage": {
+      "en": "{0} {1} Package",
+      "zh": "{0}{1}包裹",
+      "text": "Paquete: {1} ({0})"
+    },
+    "SmallSpaces.Texts.Unpack": {
+      "en": "Unpack {0}",
+      "zh": "拆封 {0}",
+      "text": "Abrir paquete: {0}"
+    },
+    "SmallSpaces.Texts.Unpacking": {
+      "en": "Unpacking {0}...",
+      "zh": "拆封 {0}中…",
+      "text": "Abriendo paquete: {0}..."
+    },
+    "SmallSpaces.Texts.MiniFridge.Name": {
+      "en": "Mini Fridge",
+      "zh": "迷你冰箱",
+      "text": "Mininevera"
+    },
+    "SmallSpaces.Texts.MiniFridge.Description": {
+      "en": "A waist-high fridge that fits a small spot. Keeps food cold as long as there is power.",
+      "zh": "齐腰高的小冰箱，小型位置就能放下。通电时可以冷藏食物。",
+      "text": "Un frigorífico que llega a la cintura y cabe en un hueco pequeño. Mantiene fría la comida mientras haya electricidad."
+    },
+    "SmallSpaces.Texts.Armchair.Name": {
+      "en": "Armchair",
+      "zh": "单人沙发",
+      "text": "Sillón"
+    },
+    "SmallSpaces.Texts.Armchair.Description": {
+      "en": "A soft chair for one. Sit down for a rest, or take a nap in it.",
+      "zh": "柔软的单人沙发，可以坐下休息，也可以打个盹。",
+      "text": "Un asiento blando para una persona. Siéntate a descansar o échate una siesta."
+    },
+    "SmallSpaces.Texts.Armchair.Rest": {
+      "en": "Rest in the armchair",
+      "zh": "在单人沙发上休息",
+      "text": "Descansar en el sillón"
+    },
+    "SmallSpaces.Texts.Armchair.Resting": {
+      "en": "Resting in the armchair...",
+      "zh": "在单人沙发上休息中…",
+      "text": "Descansando en el sillón..."
+    },
+    "SmallSpaces.Texts.SlimWasher.Name": {
+      "en": "Slim Washing Machine",
+      "zh": "窄身洗衣机",
+      "text": "Lavadora estrecha"
+    },
+    "SmallSpaces.Texts.SlimWasher.Description": {
+      "en": "A narrow washing machine for a small spot. Needs power to wash clothes.",
+      "zh": "机身窄小的洗衣机，小型位置就能放下。通电后可以清洗脏衣服。",
+      "text": "Una lavadora estrecha para un hueco pequeño. Necesita electricidad para lavar la ropa."
+    },
+    "SmallSpaces.Texts.CornerShelf.Name": {
+      "en": "Corner Shelf",
+      "zh": "墙角置物架",
+      "text": "Estante esquinero"
+    },
+    "SmallSpaces.Texts.CornerShelf.Description": {
+      "en": "A tall wooden shelf that stands in a corner. The top is open, and a sliding door covers the bottom.",
+      "zh": "立在墙角的高木架，上面是开放层板，下面有一扇推拉门。",
+      "text": "Un estante alto de madera que se coloca en una esquina. La parte de arriba es abierta y una puerta corredera cubre la de abajo."
+    },
+    "SmallSpaces.Texts.WallCabinet.Name": {
+      "en": "Wall Cabinet",
+      "zh": "吊柜",
+      "text": "Armario de pared"
+    },
+    "SmallSpaces.Texts.WallCabinet.Description": {
+      "en": "A wooden cabinet that hangs on the wall, with two doors and storage inside.",
+      "zh": "挂在墙上的双门木柜，里面可以放东西。",
+      "text": "Un armario de madera que se cuelga en la pared, con dos puertas y almacenamiento dentro."
+    },
+    "SmallSpaces.Texts.DyeColours.SageGreen": {
+      "en": "Sage Green",
+      "zh": "鼠尾草绿",
+      "text": "Verde salvia"
+    },
+    "SmallSpaces.Texts.DyeColours.Terracotta": {
+      "en": "Terracotta",
+      "zh": "陶土橙",
+      "text": "Terracota"
+    },
+    "SmallSpaces.Texts.DyeColours.CreamYellow": {
+      "en": "Cream Yellow",
+      "zh": "奶油黄",
+      "text": "Amarillo crema"
+    },
+    "SmallSpaces.Texts.DyeColours.DuskBlue": {
+      "en": "Dusk Blue",
+      "zh": "暮蓝",
+      "text": "Azul crepúsculo"
+    },
+    "SmallSpaces.Texts.DyeColours.CherryBlossom": {
+      "en": "Cherry Blossom",
+      "zh": "樱花粉",
+      "text": "Rosa cerezo"
+    },
+    "SmallSpaces.Texts.DyeColours.OatWhite": {
+      "en": "Oat White",
+      "zh": "燕麦白",
+      "text": "Blanco avena"
+    },
+    "SmallSpaces.Texts.DyeColours.MistPurple": {
+      "en": "Mist Purple",
+      "zh": "雾紫",
+      "text": "Violeta bruma"
+    },
+    "SmallSpaces.Texts.DyeColours.OchreRed": {
+      "en": "Ochre Red",
+      "zh": "赭红",
+      "text": "Rojo ocre"
+    },
+    "SmallSpaces.Texts.ListProblems.Empty": {
+      "en": "it lists no materials",
+      "zh": "清单里没有材料",
+      "text": "no incluye ningún material"
+    },
+    "SmallSpaces.Texts.ListProblems.NotAPair": {
+      "en": "'{0}' is not written as item id:count",
+      "zh": "「{0}」没有写成「物品编号:数量」",
+      "text": "«{0}» no está escrito como id de objeto:cantidad"
+    },
+    "SmallSpaces.Texts.ListProblems.OutOfRange": {
+      "en": "'{0}' needs an item id above 0 and a count from 1 to {1}",
+      "zh": "「{0}」的物品编号要大于 0，数量要在 1 到 {1} 之间",
+      "text": "«{0}» necesita un id de objeto mayor que 0 y una cantidad de 1 a {1}"
+    },
+    "SmallSpaces.Texts.ListProblems.TooManyOfOne": {
+      "en": "item {0} is listed {1} times, more than {2}",
+      "zh": "物品 {0} 一共列了 {1} 个，超过了 {2} 个",
+      "text": "el objeto {0} aparece {1} veces, más de {2}"
+    },
+    "SmallSpaces.Texts.ListProblems.TooManyKinds": {
+      "en": "it lists {0} different materials, more than the {1} a recipe can show",
+      "zh": "清单里有 {0} 种材料，超过了配方能显示的 {1} 种",
+      "text": "incluye {0} materiales distintos, más de los {1} que puede mostrar una receta"
+    },
+    "SmallSpaces.Texts.MaterialsNotes.Empty": {
+      "en": "The list is empty, so this piece keeps its default materials.",
+      "zh": "材料清单是空的，这件家具会改用默认材料。",
+      "text": "La lista está vacía, así que este mueble conserva sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so this piece keeps its default materials.",
+      "zh": "这份清单无法读取（{0}），这件家具会改用默认材料。",
+      "text": "No se puede leer la lista ({0}), así que este mueble conserva sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so this piece keeps its default materials.",
+      "zh": "游戏里没有物品 {0}，这件家具会改用默认材料。",
+      "text": "El juego no tiene ningún objeto {0}, así que este mueble conserva sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.Dye": {
+      "en": "A dye cannot be one of the materials: picking a colour adds one when crafting, so this piece keeps its default materials.",
+      "zh": "染料不能作为材料：制作时选颜色会自动加上一份。这件家具会改用默认材料。",
+      "text": "Un tinte no puede ser uno de los materiales: al elegir un color se añade uno al fabricar, así que este mueble mantiene sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.RecipeUses": {
+      "en": "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "La receta del juego para {0} usa exactamente estos materiales. Dos recetas no pueden usar los mismos materiales, así que este mueble mantiene sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.SomeRecipeUses": {
+      "en": "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "Una receta que ya existe en el juego usa exactamente estos materiales. Dos recetas no pueden usar los mismos materiales, así que este mueble mantiene sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.OtherDefault": {
+      "en": "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "Estos son los materiales predeterminados de {0}, que los conserva por si no se puede usar su propia lista. Dos recetas no pueden usar los mismos materiales, así que este mueble mantiene sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.MaterialsNotes.OtherUses": {
+      "en": "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "{0} ya usa exactamente estos materiales. Dos recetas no pueden usar los mismos materiales, así que este mueble mantiene sus materiales predeterminados."
+    },
+    "SmallSpaces.Texts.ReturnsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so taking the piece down gives back its Return percent share.",
+      "zh": "这份清单无法读取（{0}），拆除时改按「Return percent」返还。",
+      "text": "No se puede leer la lista ({0}), así que al desmontar el mueble recuperas la parte que marca «Return percent»."
+    },
+    "SmallSpaces.Texts.ReturnsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so taking the piece down gives back its Return percent share.",
+      "zh": "游戏里没有物品 {0}，拆除时改按「Return percent」返还。",
+      "text": "En el juego no existe el objeto {0}, así que al desmontar el mueble recuperas la parte que marca «Return percent»."
+    },
+    "SmallSpaces.Texts.ReturnsNotes.Blank": {
+      "en": "Follows Return percent: {0}% of the materials.",
+      "zh": "按「Return percent」返还材料的 {0}%。",
+      "text": "Sigue «Return percent»: {0}% de los materiales."
+    },
+    "SmallSpaces.about.Name": {
+      "en": "Small Spaces",
+      "zh": "小空间家具",
+      "text": "Small Spaces"
+    },
+    "SmallSpaces.about.Description": {
+      "en": "Adds furniture for small spots: a mini fridge, an armchair, a slim washing machine, a corner shelf and a wall cabinet.",
+      "zh": "新增适合小空间的家具：迷你冰箱、单人沙发、窄身洗衣机、墙角置物架和吊柜。",
+      "text": "Añade muebles para huecos pequeños: una mininevera, un sillón, una lavadora estrecha, un estante esquinero y un armario de pared."
+    },
+    "SmallSpaces.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove Small Spaces, then load your save. Every package this mod adds becomes a package the game has without the mod: a Mini Fridge becomes a Fridge, an Armchair becomes a Sofa, a Slim Washing Machine becomes a Washing Machine, and a Corner Shelf or Wall Cabinet becomes a Medium Storage Rack. That covers your bags, storage, the floor and anywhere else in the save. The shops also stop selling the pieces. Pieces you have placed or packed up are always saved that way, so they are already safe. Then save the game, quit, and remove SmallSpaces.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除小空间家具模组之前请先打开此项，然后读取存档。本模组的家具包裹都会变成游戏原有的家具：迷你冰箱变成双门冰箱，单人沙发变成沙发，窄身洗衣机变成洗衣机，墙角置物架和吊柜变成中型置物架。背包、储物、地上以及存档里其他地方的包裹都会处理，商店也不再出售这些家具。已摆放和已打包的家具本来就是这样保存的，不受影响。然后存档、退出游戏，再删除 SmallSpaces.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Activa esto antes de quitar Small Spaces y luego carga tu partida. Cada paquete que añade este mod se convierte en uno que el juego tiene sin el mod: una mininevera pasa a ser un frigorífico de dos puertas, un sillón pasa a ser un sofá, una lavadora estrecha pasa a ser una lavadora, y un estante esquinero o un armario de pared pasan a ser una estantería mediana. Esto incluye tus mochilas, el almacenamiento, el suelo y cualquier otro lugar de la partida. Las tiendas también dejan de vender estos muebles. Los muebles que has colocado o empaquetado siempre se guardan de esa forma, así que ya están a salvo. Después guarda la partida, sal y elimina SmallSpaces.dll. LogOutput.log enumera lo que ha cambiado. Desactivar esto otra vez no devuelve los paquetes a como estaban."
+    },
+    "SmallSpaces.config.Dismantle.ReturnPercent": {
+      "en": "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.",
+      "zh": "拆除本模组的家具时返还多少材料，按配方的百分比计。50 约为一半，和普通家具一样。0 什么都不返还，100 全部返还。总数向下取整，但只要不是 0，至少返还一件。填了 Returns 清单的家具按清单返还。",
+      "text": "Qué parte de sus materiales devuelve un mueble al desmontarlo, como porcentaje de su receta. 50 es más o menos la mitad, como otros muebles del juego. 0 no devuelve nada y 100 lo devuelve todo. El total se redondea hacia abajo, pero siempre es al menos un objeto, salvo que esto sea 0. Un mueble con la lista Returns rellena devuelve esa lista en su lugar."
+    },
+    "SmallSpaces.config.MiniFridge.StorageWidth": {
+      "en": "How many slots wide the Mini Fridge's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "迷你冰箱的储物格有几格宽。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de ancho tiene el almacenamiento de la mininevera. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.MiniFridge.StorageHeight": {
+      "en": "How many slots high the Mini Fridge's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "迷你冰箱的储物格有几格高。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de alto tiene el almacenamiento de la mininevera. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.MiniFridge.ColdRate": {
+      "en": "How fast food spoils in the Mini Fridge while it has power. Lower keeps food longer: 0.2 is a fifth of the normal speed, the same as the game's fridge.",
+      "zh": "迷你冰箱通电时，里面的食物变质有多快。数字越小，保存得越久：0.2 是平常速度的五分之一，和游戏里的冰箱一样。",
+      "text": "A qué velocidad se pudre la comida en la mininevera mientras tiene electricidad. Cuanto más bajo, más dura la comida: 0.2 es una quinta parte de la velocidad normal, lo mismo que el frigorífico del juego."
+    },
+    "SmallSpaces.config.MiniFridge.PowerCost": {
+      "en": "Power the Mini Fridge draws all the time. The game's fridge draws 2.",
+      "zh": "迷你冰箱的耗电量，一直耗电。游戏里的冰箱耗电 2。",
+      "text": "Electricidad que gasta la mininevera todo el tiempo. El frigorífico del juego gasta 2."
+    },
+    "SmallSpaces.config.MiniFridge.Materials": {
+      "en": "What it takes to craft the Mini Fridge Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作迷你冰箱包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Lo que hace falta para fabricar el paquete de mininevera, escrito como pares id de objeto:cantidad separados por comas. Hasta 7 objetos distintos y hasta 99 de cada uno. Si el juego no puede usar la lista (por un objeto desconocido, un tinte o los mismos materiales que otra receta), se usa la predeterminada y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.MiniFridge.Returns": {
+      "en": "What the Mini Fridge gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除迷你冰箱时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Lo que devuelve la mininevera cuando la desmontas, escrito como Materials. Si se deja vacío, devuelve la parte de sus materiales que marca ReturnPercent (en Dismantle). none no devuelve nada. Una lista devuelve exactamente lo que indica, y puede incluir cualquier objeto. Hasta 7 objetos distintos y hasta 99 de cada uno. Si la lista no se puede leer o incluye un objeto que no existe, el mueble devuelve la parte de ReturnPercent y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.MiniFridge.CraftLevel": {
+      "en": "The Production level you need to craft the Mini Fridge. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作迷你冰箱需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "El nivel de Producción que necesitas para fabricar la mininevera. Su receta aparece en el banco de trabajo cuando lo alcanzas."
+    },
+    "SmallSpaces.config.MiniFridge.ShopPrice": {
+      "en": "What the furniture shops ask for the Mini Fridge before the disaster.",
+      "zh": "灾难前家具店卖迷你冰箱的价格。",
+      "text": "Lo que piden las tiendas de muebles por la mininevera antes del desastre."
+    },
+    "SmallSpaces.config.MiniFridge.ShopStock": {
+      "en": "How many of this piece each furniture shop has for sale before the disaster. 0 takes it off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件迷你冰箱出售。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Cuántas unidades de este mueble tiene a la venta cada tienda de muebles antes del desastre. Con 0 se retira de los estantes. Si una tienda ya tiene más que esto, sus existencias bajan a este número. Los muebles que ya compraste siguen siendo tuyos."
+    },
+    "SmallSpaces.config.Armchair.NapStamina": {
+      "en": "How much Stamina a nap in the Armchair gives, counted each half hour. The game's sofas give 6.",
+      "zh": "在单人沙发上小睡恢复多少精力，每半小时算一次。游戏里的沙发是 6。",
+      "text": "Cuánta Energía da una siesta en el sillón, contada cada media hora. Los sofás del juego dan 6."
+    },
+    "SmallSpaces.config.Armchair.RestMorale": {
+      "en": "How much Morale you get for resting in the Armchair until the time runs out. 0 gives none.",
+      "zh": "在单人沙发上休息到时间结束能增加多少心态。0 表示不增加。",
+      "text": "Cuánta Moral ganas por descansar en el sillón hasta que se acaba el tiempo. 0 no da nada."
+    },
+    "SmallSpaces.config.Armchair.Materials": {
+      "en": "What it takes to craft the Armchair Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作单人沙发包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Lo que hace falta para fabricar el paquete de sillón, escrito como pares id de objeto:cantidad separados por comas. Hasta 7 objetos distintos y hasta 99 de cada uno. Si el juego no puede usar la lista (por un objeto desconocido, un tinte o los mismos materiales que otra receta), se usa la predeterminada y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.Armchair.Returns": {
+      "en": "What the Armchair gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除单人沙发时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Lo que devuelve el sillón cuando lo desmontas, escrito como Materials. Si se deja vacío, devuelve la parte de sus materiales que marca ReturnPercent (en Dismantle). none no devuelve nada. Una lista devuelve exactamente lo que indica, y puede incluir cualquier objeto. Hasta 7 objetos distintos y hasta 99 de cada uno. Si la lista no se puede leer o incluye un objeto que no existe, el mueble devuelve la parte de ReturnPercent y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.Armchair.CraftLevel": {
+      "en": "The Production level you need to craft the Armchair. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作单人沙发需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "El nivel de Producción que necesitas para fabricar el sillón. Su receta aparece en el banco de trabajo cuando lo alcanzas."
+    },
+    "SmallSpaces.config.Armchair.ShopPrice": {
+      "en": "What the furniture shops ask for the Armchair before the disaster.",
+      "zh": "灾难前家具店卖单人沙发的价格。",
+      "text": "Lo que piden las tiendas de muebles por el sillón antes del desastre."
+    },
+    "SmallSpaces.config.Armchair.ShopStock": {
+      "en": "How many of this piece each furniture shop has for sale before the disaster. 0 takes it off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件单人沙发出售。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Cuántas unidades de este mueble tiene a la venta cada tienda de muebles antes del desastre. Con 0 se retira de los estantes. Si una tienda ya tiene más que esto, sus existencias bajan a este número. Los muebles que ya compraste siguen siendo tuyos."
+    },
+    "SmallSpaces.config.SlimWasher.PowerCost": {
+      "en": "Power the Slim Washing Machine draws while it washes. The rest of the time it draws nothing. The game's washing machine draws 2.",
+      "zh": "窄身洗衣机洗衣时的耗电量，不洗时不耗电。游戏里的洗衣机耗电 2。",
+      "text": "Electricidad que gasta la lavadora estrecha mientras lava. El resto del tiempo no gasta nada. La lavadora del juego gasta 2."
+    },
+    "SmallSpaces.config.SlimWasher.Materials": {
+      "en": "What it takes to craft the Slim Washing Machine Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作窄身洗衣机包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Lo que hace falta para fabricar el paquete de lavadora estrecha, escrito como pares id de objeto:cantidad separados por comas. Hasta 7 objetos distintos y hasta 99 de cada uno. Si el juego no puede usar la lista (por un objeto desconocido, un tinte o los mismos materiales que otra receta), se usa la predeterminada y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.SlimWasher.Returns": {
+      "en": "What the Slim Washing Machine gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除窄身洗衣机时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Lo que devuelve la lavadora estrecha cuando la desmontas, escrito como Materials. Si se deja vacío, devuelve la parte de sus materiales que marca ReturnPercent (en Dismantle). none no devuelve nada. Una lista devuelve exactamente lo que indica, y puede incluir cualquier objeto. Hasta 7 objetos distintos y hasta 99 de cada uno. Si la lista no se puede leer o incluye un objeto que no existe, el mueble devuelve la parte de ReturnPercent y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.SlimWasher.CraftLevel": {
+      "en": "The Production level you need to craft the Slim Washing Machine. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作窄身洗衣机需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "El nivel de Producción que necesitas para fabricar la lavadora estrecha. Su receta aparece en el banco de trabajo cuando lo alcanzas."
+    },
+    "SmallSpaces.config.SlimWasher.ShopPrice": {
+      "en": "What the furniture shops ask for the Slim Washing Machine before the disaster.",
+      "zh": "灾难前家具店卖窄身洗衣机的价格。",
+      "text": "Lo que piden las tiendas de muebles por la lavadora estrecha antes del desastre."
+    },
+    "SmallSpaces.config.SlimWasher.ShopStock": {
+      "en": "How many of this piece each furniture shop has for sale before the disaster. 0 takes it off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件窄身洗衣机出售。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Cuántas unidades de este mueble tiene a la venta cada tienda de muebles antes del desastre. Con 0 se retira de los estantes. Si una tienda ya tiene más que esto, sus existencias bajan a este número. Los muebles que ya compraste siguen siendo tuyos."
+    },
+    "SmallSpaces.config.CornerShelf.RightCorner": {
+      "en": "Off, corner shelves fit a corner on their left. On, they are turned to fit a corner on their right. This changes every corner shelf in your home, including the ones already placed.",
+      "zh": "关闭时，墙角置物架适合左边的墙角。打开后，置物架会转过来，适合右边的墙角。家里所有的墙角置物架都会改变，包括已经摆好的。",
+      "text": "Desactivado, los estantes esquineros encajan en una esquina a su izquierda. Activado, se giran para encajar en una esquina a su derecha. Esto cambia todos los estantes esquineros de tu casa, incluidos los que ya están colocados."
+    },
+    "SmallSpaces.config.CornerShelf.StorageWidth": {
+      "en": "How many slots wide the Corner Shelf's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "墙角置物架的储物格有几格宽。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de ancho tiene el almacenamiento del estante esquinero. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.CornerShelf.StorageHeight": {
+      "en": "How many slots high the Corner Shelf's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "墙角置物架的储物格有几格高。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de alto tiene el almacenamiento del estante esquinero. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.CornerShelf.Materials": {
+      "en": "What it takes to craft the Corner Shelf Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作墙角置物架包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Lo que hace falta para fabricar el paquete de estante esquinero, escrito como pares id de objeto:cantidad separados por comas. Hasta 7 objetos distintos y hasta 99 de cada uno. Si el juego no puede usar la lista (por un objeto desconocido, un tinte o los mismos materiales que otra receta), se usa la predeterminada y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.CornerShelf.Returns": {
+      "en": "What the Corner Shelf gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除墙角置物架时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Lo que devuelve el estante esquinero cuando lo desmontas, escrito como Materials. Si se deja vacío, devuelve la parte de sus materiales que marca ReturnPercent (en Dismantle). none no devuelve nada. Una lista devuelve exactamente lo que indica, y puede incluir cualquier objeto. Hasta 7 objetos distintos y hasta 99 de cada uno. Si la lista no se puede leer o incluye un objeto que no existe, el mueble devuelve la parte de ReturnPercent y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.CornerShelf.CraftLevel": {
+      "en": "The Production level you need to craft the Corner Shelf. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作墙角置物架需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "El nivel de Producción que necesitas para fabricar el estante esquinero. Su receta aparece en el banco de trabajo cuando lo alcanzas."
+    },
+    "SmallSpaces.config.CornerShelf.ShopPrice": {
+      "en": "What the furniture shops ask for the Corner Shelf before the disaster.",
+      "zh": "灾难前家具店卖墙角置物架的价格。",
+      "text": "Lo que piden las tiendas de muebles por el estante esquinero antes del desastre."
+    },
+    "SmallSpaces.config.CornerShelf.ShopStock": {
+      "en": "How many of this piece each furniture shop has for sale before the disaster. 0 takes it off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件墙角置物架出售。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Cuántas unidades de este mueble tiene a la venta cada tienda de muebles antes del desastre. Con 0 se retira de los estantes. Si una tienda ya tiene más que esto, sus existencias bajan a este número. Los muebles que ya compraste siguen siendo tuyos."
+    },
+    "SmallSpaces.config.WallCabinet.StorageWidth": {
+      "en": "How many slots wide the Wall Cabinet's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "吊柜的储物格有几格宽。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de ancho tiene el almacenamiento del armario de pared. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.WallCabinet.StorageHeight": {
+      "en": "How many slots high the Wall Cabinet's storage is. If you make it smaller, things that no longer fit move to a free spot or drop on the floor next to it the next time the save loads.",
+      "zh": "吊柜的储物格有几格高。改小以后，放不下的东西会在下次读取存档时挪到空位，或者掉在旁边的地上。",
+      "text": "Cuántos espacios de alto tiene el almacenamiento del armario de pared. Si lo reduces, lo que ya no quepa se mueve a un espacio libre o cae al suelo a su lado la próxima vez que se cargue la partida."
+    },
+    "SmallSpaces.config.WallCabinet.Materials": {
+      "en": "What it takes to craft the Wall Cabinet Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作吊柜包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Lo que hace falta para fabricar el paquete de armario de pared, escrito como pares id de objeto:cantidad separados por comas. Hasta 7 objetos distintos y hasta 99 de cada uno. Si el juego no puede usar la lista (por un objeto desconocido, un tinte o los mismos materiales que otra receta), se usa la predeterminada y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.WallCabinet.Returns": {
+      "en": "What the Wall Cabinet gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除吊柜时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Lo que devuelve el armario de pared cuando lo desmontas, escrito como Materials. Si se deja vacío, devuelve la parte de sus materiales que marca ReturnPercent (en Dismantle). none no devuelve nada. Una lista devuelve exactamente lo que indica, y puede incluir cualquier objeto. Hasta 7 objetos distintos y hasta 99 de cada uno. Si la lista no se puede leer o incluye un objeto que no existe, el mueble devuelve la parte de ReturnPercent y LogOutput.log dice por qué."
+    },
+    "SmallSpaces.config.WallCabinet.CraftLevel": {
+      "en": "The Production level you need to craft the Wall Cabinet. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作吊柜需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "El nivel de Producción que necesitas para fabricar el armario de pared. Su receta aparece en el banco de trabajo cuando lo alcanzas."
+    },
+    "SmallSpaces.config.WallCabinet.ShopPrice": {
+      "en": "What the furniture shops ask for the Wall Cabinet before the disaster.",
+      "zh": "灾难前家具店卖吊柜的价格。",
+      "text": "Lo que piden las tiendas de muebles por el armario de pared antes del desastre."
+    },
+    "SmallSpaces.config.WallCabinet.ShopStock": {
+      "en": "How many of this piece each furniture shop has for sale before the disaster. 0 takes it off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件吊柜出售。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Cuántas unidades de este mueble tiene a la venta cada tienda de muebles antes del desastre. Con 0 se retira de los estantes. Si una tienda ya tiene más que esto, sus existencias bajan a este número. Los muebles que ya compraste siguen siendo tuyos."
+    }
+  }
+}
